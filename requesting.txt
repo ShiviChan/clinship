@@ -1,0 +1,70 @@
+awb:BLC004769
+shipment_datedd_mm_yyyy:8/8/2017
+shippers_reference_number:4081153-S86013
+customer_code:BL
+cod_amount:861.5
+payment_mode:COD
+content_description:Handle with care
+consignee_name:parveen
+shipper_name:
+consignee_address_line_1:esic panchdeep bhawan sector 16
+consignee_address_line_2:near laxmi narayan mandir
+consignee_address_line_3:
+consignee_address_line_4:
+consignee_city:FARIDABAD
+consignee_pincode:121002
+consignee_phone_number:9899212185
+consignee_mobile:8700284400
+piece:3
+box_weightkgs:0.974
+declared_value:861.5
+
+
+http://localhost:8000/api/addconsignment
+
+
+
+air_waybill_number:BLC004769
+datedd_mm_yyyy:8/8/2017
+order_numberref_no.:4081153-S86013
+customer_code:BL
+cod_amount:861.5
+product:Test Reverse Product
+consignee:Handle with care
+consignee_address1:esic panchdeep bhawan sector 16
+consignee_address2:near laxmi narayan mandir
+consignee_address3:
+destination_city:FARIDABAD
+pincode:121002
+state:Delhi
+mobile:9899212185
+telephone:8700284400
+item_description:Test Item Desc.
+pieces:3
+collectable_value:300
+declared_value:400
+actual_weightg:500
+volumetric_weightg:550
+lengthcms:3
+breadthcms:4
+heightcms:5
+issue_category:Test category
+merchant_id:Test merchant_id
+merchant_name:Test merchant_name
+merchant_mobile_no:Test merchant_mobile_no
+merchant_address:Test merchant_address
+merchant_city:Test merchant_city
+merchant_state:Test merchant_state
+merchant_pincode:Test merchant_pincode
+reqid:Test reqid
+requesttype:Test requesttype
+reason_of_return:Test reason_of_return
+sku:Test sku
+brand:Test brand
+category:Test category
+size:Test size
+color:Test color
+paytm_code:Test paytm_code
+serialorimeino:Test serialorimeino
+
+http://localhost:8000/api/addreverseconsignment

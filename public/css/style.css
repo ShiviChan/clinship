@@ -1,0 +1,156 @@
+.shipmentTracking {
+    float: right;
+    margin-right: 80px;
+}
+
+.print_drs {
+    background: url(../image/printer.png);
+    height: 103px;
+    width: 101px;
+    margin-left: 120px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+.print_text {
+    margin-left: 118px;
+    font-weight: bold;
+}
+
+@media print {
+
+    .no-print,
+    .no-print * {
+        display: none !important;
+    }
+}
+
+
+.strike {
+    display: block;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 10px 0;
+}
+
+.strike>span {
+    position: relative;
+    display: inline-block;
+}
+
+.strike>span:before,
+.strike>span:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 9999px;
+    height: 1px;
+    background: #636B6F;
+}
+
+.strike>span:before {
+    right: 100%;
+    margin-right: 15px;
+}
+
+.strike>span:after {
+    left: 100%;
+    margin-left: 15px;
+}
+
+.button-chart-aging {
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 12px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 15px 2px;
+    cursor: pointer;
+}
+
+.button_danger {
+    background-color: #FF0000;
+}
+
+.button_warning {
+    background-color: #EC971F;
+}
+
+.chart_div {
+    text-align: center;
+    margin-bottom: 100px;
+
+}
+
+.app {
+    margin-top: 50px;
+}
+
+input[readonly] {
+    background-color: #CCC !important;
+    font-size: 1em;
+}
+
+.asnm-logo {
+    margin: 0 0 0 64px;
+    height: 47px;
+}
+
+svg>g>g:last-child {
+    pointer-events: none
+}
+
+/*.ui-datepicker-calendar {
+    display: none;
+    }*/
+
+
+#loader {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.75) url(../image/Spinner.svg) no-repeat center center;
+    z-index: 10000;
+}
+
+.branchBold {
+    font-weight: bold;
+    font-family: 'Brush Script MT', cursive;
+    color: blue;
+    font-size: 15px;
+    font-style: initial;
+    text-decoration: underline;
+}
+
+.span_hover {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: top;
+}
+
+.span_hover:hover {
+    z-index: 1;
+    width: auto;
+    background-color: #FFFFCC;
+}
+
+.nav-tabs {
+    font-weight: bold;
+    color: #000000;
+}
+
+.customClass td {
+    padding: 3px 8px 3px 8px;
+}
